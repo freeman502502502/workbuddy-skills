@@ -1,0 +1,42 @@
+{
+  "name": "示例-配乐版",
+  "video": "C:/path/to/video.mp4",
+  "bgm": "C:/path/to/music.flac",
+  "width": 1920,
+  "height": 1080,
+  "drafts_root": null,
+  "cut_start": 0,
+  "cut_end": null,
+  "pregraded_file": null,
+  "fit_to_audio": true,
+  "audio_duration": null,
+  "speed": null,
+  "target_duration": null,
+  "mute_original": true,
+  "bgm_volume": 0.85,
+  "filters": [
+    { "name": "清晰明亮", "intensity": 85.0 },
+    { "name": "复古蓝调", "intensity": 55.0 }
+  ],
+  "subtitle_style": {
+    "font": "风铃悠悠",
+    "size": 8.0,
+    "color": [1.0, 0.83, 0.0],
+    "bold": true,
+    "border_color": [0.0, 0.0, 0.0],
+    "border_width": 50.0,
+    "transform_y": -0.78
+  },
+  "subtitles": [],
+  "beat": {
+    "enabled": false,
+    "beats_json": null,
+    "group_size": 4,
+    "min_cut": 1.0,
+    "shuffle": true,
+    "shuffle_seed": 20261207,
+    "transition": "抖动",
+    "transition_duration": "0.4s"
+  },
+  "manifest": null
+}
